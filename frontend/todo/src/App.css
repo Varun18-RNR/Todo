@@ -1,0 +1,8 @@
+/* App.css is essentially empty now, relying entirely on the robust utility/component classes defined in index.css.
+   We just keep this for any specific app-level overrides if needed in the future. */
+.app-container-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
